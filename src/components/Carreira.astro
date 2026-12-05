@@ -62,6 +62,7 @@ const hoje = new Date().toISOString().slice(0, 7);
                     <h4 class="font-semibold text-text">{data.cargo}</h4>
                     {variosCargos && <p class="font-mono text-xs text-subtle shrink-0">{formatPeriodo(data.inicio, data.fim, lang)}</p>}
                   </div>
+                  {data.descricao && <p class="mt-2 text-sm text-subtle leading-relaxed">{data.descricao}</p>}
                   <ul class="mt-3 space-y-2 text-sm text-muted leading-relaxed list-disc pl-4 marker:text-accent/60">
                     {data.bullets.map((bullet) => <li>{bullet}</li>)}
                   </ul>

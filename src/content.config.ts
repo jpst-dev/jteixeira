@@ -44,9 +44,11 @@ const carreira = defineCollection({
     local: z.string(),
     inicio: anoMes,
     fim: anoMes.optional(),
+    // Uma frase sobre o time/produto, antes dos bullets.
+    descricao: z.string().optional(),
     bullets: z.array(z.string()),
     tags: z.array(z.string()),
-    en: z.object({ cargo: z.string(), local: z.string(), bullets: z.array(z.string()), tags: z.array(z.string()).optional() }).optional(),
+    en: z.object({ cargo: z.string(), local: z.string(), descricao: z.string().optional(), bullets: z.array(z.string()), tags: z.array(z.string()).optional() }).optional(),
   }),
 });
 
