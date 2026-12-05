@@ -1,76 +1,115 @@
 [
   {
-    "id": "mercado-eletronico-jr",
+    "id": "mercado-eletronico-apia",
     "empresa": "Mercado Eletrônico",
     "logo": "/empresas/mercado-eletronico.jpg",
-    "cargo": "Desenvolvedor Front-end Jr",
+    "cargo": "Desenvolvedor Full Stack · Time APIA",
     "local": "São Paulo, SP · remoto",
-    "inicio": "2025-06",
+    "inicio": "2026-03",
+    "descricao": "Time APIA (Accounts Payable and Invoice Automation): jornada do pedido ao pagamento numa plataforma de compras B2B usada por grandes empresas, cobrindo pré-pedido, pedido, nota fiscal e recebimentos.",
     "bullets": [
-      "Desenvolvimento full stack: interfaces em Vue.js/Nuxt e APIs REST em C#/.NET.",
-      "Uso de IA (agentes de código) para acelerar desenvolvimento, refatoração e criação de testes, com revisão humana.",
-      "Evolução do Design System da plataforma.",
-      "Testes automatizados com Jest e Cypress.",
-      "Code review, CI e colaboração com produto, UX e QA em Scrum."
+      "Adaptei as jornadas de pedido e nota fiscal à Reforma Tributária (IBS, CBS e IS), com regras fiscais novas atravessando front-end e back-end.",
+      "Desenvolvo full stack: interfaces em Vue.js/Nuxt e APIs REST em C#/.NET.",
+      "Implementei controle de acesso a documentos e melhorei a observabilidade dos serviços.",
+      "IA no centro do desenvolvimento, que eu já usava antes de virar padrão na empresa: Claude Code com skills de code review, MCPs (Jira, Playwright) e agentes que acompanham merge requests, sempre com revisão humana e testes."
     ],
     "tags": [
       "Vue.js",
-      "C#/.NET",
       "Nuxt",
-      "IA",
-      "APIs REST",
-      "Jest",
-      "Cypress"
+      "C#/.NET",
+      "Reforma Tributária",
+      "Claude Code",
+      "MCP",
+      "Observabilidade"
     ],
     "en": {
-      "cargo": "Junior Front-end Developer",
+      "cargo": "Full Stack Developer · APIA Team",
       "local": "São Paulo, Brazil · remote",
+      "descricao": "APIA team (Accounts Payable and Invoice Automation): the order-to-payment journey on a B2B procurement platform used by large enterprises, covering pre-orders, orders, invoices and receipts.",
       "bullets": [
+        "Adapted the order and invoice journeys to Brazil’s Tax Reform (IBS, CBS and IS), with new tax rules running across front end and back end.",
         "Full stack development: Vue.js/Nuxt interfaces and C#/.NET REST APIs.",
-        "Using AI (coding agents) to speed up development, refactoring and test writing, with human review.",
-        "Evolving the platform’s Design System.",
-        "Automated testing with Jest and Cypress.",
-        "Code review, CI and collaboration with product, UX and QA in Scrum."
+        "Implemented document access control and improved service observability.",
+        "AI at the core of development, which I was already using before it became the company standard: Claude Code with code review skills, MCPs (Jira, Playwright) and agents that follow merge requests, always with human review and tests."
       ],
       "tags": [
         "Vue.js",
-        "C#/.NET",
         "Nuxt",
-        "AI",
-        "REST APIs",
-        "Jest",
-        "Cypress"
+        "C#/.NET",
+        "Tax Reform",
+        "Claude Code",
+        "MCP",
+        "Observability"
       ]
     }
   },
   {
-    "id": "mercado-eletronico-programador",
+    "id": "mercado-eletronico-eds",
     "empresa": "Mercado Eletrônico",
     "logo": "/empresas/mercado-eletronico.jpg",
-    "cargo": "Programador Front-end",
+    "cargo": "Desenvolvedor Front-end · EDS (Eletro Design System)",
     "local": "São Paulo, SP · remoto",
-    "inicio": "2022-07",
-    "fim": "2025-06",
+    "inicio": "2023-12",
+    "fim": "2026-03",
+    "descricao": "Time responsável pelo Design System de toda a plataforma de compras B2B, a biblioteca de componentes usada por todos os times de produto.",
     "bullets": [
-      "Construção de interfaces escaláveis em Vue.js e Nuxt.js para produto.",
-      "Participação na criação do Design System do zero, padronizando componentes entre times.",
-      "Implantação de testes automatizados (Jest, Cypress) e práticas de TDD no time."
+      "Desenvolvi e evoluí componentes complexos: grid de dados, filtros, sidebar, select, tabs e inputs, além dos widgets de dashboard e analytics.",
+      "Participei da atualização da paleta de cores e dos design tokens da plataforma.",
+      "Ajudei a iniciar o EletroDS Next em Vue 3: criei os tokens, o bloco de login e o componente base de layout.",
+      "Trabalho a partir do Figma, com documentação e testes automatizados em Cypress.",
+      "Já usava IA no dia a dia para gerar testes, documentação e refatorações, sempre com revisão."
     ],
     "tags": [
       "Vue.js",
+      "Vue 3",
       "Design System",
-      "Nuxt",
-      "TDD",
-      "Jest",
+      "Design tokens",
+      "Figma",
       "Cypress"
     ],
     "en": {
-      "cargo": "Front-end Programmer",
+      "cargo": "Front-end Developer · EDS (Eletro Design System)",
       "local": "São Paulo, Brazil · remote",
+      "descricao": "Team responsible for the Design System of the whole B2B procurement platform: the component library used by every product team.",
       "bullets": [
-        "Built scalable product interfaces with Vue.js and Nuxt.js.",
-        "Helped create the Design System from scratch, standardizing components across teams.",
-        "Introduced automated testing (Jest, Cypress) and TDD practices to the team."
+        "Built and evolved complex components: data grid, filters, sidebar, select, tabs and inputs, plus the dashboard and analytics widgets.",
+        "Took part in updating the platform’s color palette and design tokens.",
+        "Helped kick off EletroDS Next in Vue 3: built the tokens, the login block and the base layout component.",
+        "Worked from Figma, with documentation and automated tests in Cypress.",
+        "Already used AI day to day to generate tests, documentation and refactorings, always with review."
+      ]
+    }
+  },
+  {
+    "id": "mercado-eletronico-home",
+    "empresa": "Mercado Eletrônico",
+    "logo": "/empresas/mercado-eletronico.jpg",
+    "cargo": "Desenvolvedor Front-end · Time Home",
+    "local": "São Paulo, SP · remoto",
+    "inicio": "2022-07",
+    "fim": "2023-12",
+    "descricao": "Time responsável pelas telas de entrada da plataforma de compras B2B: dashboard e acompanhamento de requisições, pedidos, contratos, notas fiscais e fornecedores.",
+    "bullets": [
+      "Desenvolvi o dashboard personalizável, com widgets que o usuário arrasta e redimensiona, gráficos e grids configuráveis.",
+      "Construí filtros sugeridos e de múltiplos valores e o acompanhamento de pendências de compra e aprovação.",
+      "Integrei as telas às APIs do back-end, com internacionalização (i18n) e testes em Cypress.",
+      "Contribuí com componentes da biblioteca compartilhada da empresa, o que me levou ao time de Design System."
+    ],
+    "tags": [
+      "Vue.js",
+      "Nuxt",
+      "Cypress",
+      "i18n"
+    ],
+    "en": {
+      "cargo": "Front-end Developer · Home Team",
+      "local": "São Paulo, Brazil · remote",
+      "descricao": "Team responsible for the entry screens of the B2B procurement platform: the dashboard and tracking of requisitions, orders, contracts, invoices and suppliers.",
+      "bullets": [
+        "Built the customizable dashboard, with widgets users can drag and resize, plus configurable charts and grids.",
+        "Built suggested and multi-value filters and the tracking of pending purchases and approvals.",
+        "Integrated the screens with the back-end APIs, with internationalization (i18n) and Cypress tests.",
+        "Contributed components to the company’s shared library, which led me to the Design System team."
       ]
     }
   },

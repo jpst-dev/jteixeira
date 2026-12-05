@@ -4,9 +4,9 @@ import type { Lang } from './rotas';
 
 const pt = {
   meta: {
-    titulo: 'João Pedro Teixeira — Full Stack Developer · AI-Assisted Engineering',
+    titulo: 'João Pedro Teixeira — Full Stack Developer · AI-Native Engineering',
     descricao:
-      'Desenvolvedor full stack com 4+ anos construindo produtos web do Design System à API: Vue/Nuxt, React/Next, TypeScript e C#/.NET, com IA no fluxo e foco em testes e qualidade.',
+      'Desenvolvedor full stack · AI-Native Engineering. 4+ anos construindo produtos web do Design System à API: Vue/Nuxt, React, TypeScript e C#/.NET, com Claude Code, agentes de IA e MCP no centro do fluxo e foco em testes e qualidade.',
     locale: 'pt_BR',
     htmlLang: 'pt-BR',
   },
@@ -23,9 +23,9 @@ const pt = {
   },
   hero: {
     local: 'Lins, SP · remoto',
-    frases: ['Full Stack Developer', 'Vue.js · Nuxt · TypeScript', 'React · Next.js · Tailwind', 'C# · .NET · APIs REST', 'Claude Code · Cursor · IA'],
+    frases: ['Full Stack Developer', 'AI-Native Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · APIs REST', 'Claude Code · AI Agents · MCP'],
     frasesSr:
-      'Full Stack Developer — Vue.js, Nuxt, TypeScript, React, Next.js, Tailwind, C#, .NET, APIs REST, Claude Code, Cursor e IA',
+      'Full Stack Developer · AI-Native Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents e MCP',
     pitch: 'Construo produtos web do Design System à API — com IA no centro do fluxo e eu no controle da qualidade.',
     verProjetos: 'Ver projetos',
     baixarCv: 'Baixar CV',
@@ -38,9 +38,14 @@ const pt = {
     linha1: 'Um pouco',
     linha2: 'sobre mim.',
     paragrafos: [
-      'Sou desenvolvedor full stack com mais de 4 anos construindo produtos web, do Design System à API. Minha base é front-end — Vue.js, Nuxt, React, Next.js e TypeScript — com foco em performance, acessibilidade e código sustentável, apoiado em TDD e testes automatizados (Jest, Cypress).',
-      'Hoje atuo também no backend com C#/.NET e APIs REST, cuidando da integração entre as camadas.',
-      'Trabalho com IA como parte central do meu fluxo: agentes de código como Claude Code e Cursor para prototipar, refatorar e gerar testes — sempre comigo no controle da arquitetura, da revisão e da qualidade.',
+      'Sou desenvolvedor full stack com mais de 4 anos construindo produtos web — e com IA no centro de como eu desenvolvo.',
+      'Passei por três frentes no Mercado Eletrônico, uma plataforma de compras B2B: o dashboard e as telas principais do produto (time Home), o Design System da plataforma (EDS, incluindo a nova versão em Vue 3) e, hoje, desenvolvimento full stack no time de Contas a Pagar e Automação de Notas, onde adaptei as jornadas fiscais à Reforma Tributária. Uso Vue/Nuxt no front e C#/.NET no back.',
+    ],
+    iaTitulo: 'Uso IA no desenvolvimento desde antes de ela virar padrão no mercado',
+    ia: [
+      'Fluxo agêntico estruturado: especificação → plano → implementação com agentes → testes → revisão humana.',
+      'Customizo as ferramentas: skills de code review, MCPs (Jira, Playwright), agentes que acompanham merge requests e instruções de projeto que mantêm o padrão do código.',
+      'IA acelera, mas a arquitetura, a revisão e a qualidade são minhas: TDD e testes em tudo que é gerado.',
     ],
     entregasTitulo: 'O que entrego',
     entregas: [
@@ -51,7 +56,7 @@ const pt = {
     ],
     stats: [
       { valor: '4+ anos', legenda: 'construindo produtos web' },
-      { valor: 'Design System', legenda: 'criado do zero e em evolução' },
+      { valor: 'Design System', legenda: 'EletroDS Next iniciado em Vue 3' },
       { valor: 'Vue · React · .NET', legenda: 'do front à API' },
     ],
   },
@@ -87,7 +92,7 @@ const pt = {
     linha1: 'Vamos',
     linha2: 'conversar?',
     texto:
-      'Aberto a oportunidades como Full Stack / AI-Assisted Developer — e a trocar ideia sobre Vue, .NET, Design Systems e IA no desenvolvimento.',
+      'Aberto a oportunidades como Full Stack / AI-Native Developer — e a trocar ideia sobre Vue, .NET, Design Systems e IA no desenvolvimento.',
     copiar: 'Copiar',
     copiado: 'Copiado!',
     copiadoStatus: 'E-mail copiado para a área de transferência',
@@ -106,7 +111,7 @@ const pt = {
     tituloPagina: 'João Pedro Teixeira — Currículo',
     resumoTitulo: 'Resumo',
     resumo:
-      'Desenvolvedor full stack com mais de 4 anos construindo produtos web, do Design System à API. Base sólida em front-end com Vue.js, Nuxt, React, Next.js e TypeScript, atuando também no backend com C#/.NET e APIs REST. Uso IA (Claude Code, Cursor) no centro do fluxo para prototipar, refatorar e gerar testes — com revisão humana e foco em qualidade, TDD, acessibilidade e performance.',
+      'Desenvolvedor full stack com 4+ anos construindo produtos web, com IA no centro de como eu desenvolvo. No Mercado Eletrônico (compras B2B), passei pelo dashboard do produto, pelo Design System da plataforma (incluindo o EletroDS Next em Vue 3) e hoje atuo full stack em Contas a Pagar, com Vue/Nuxt e C#/.NET. Fluxo agêntico estruturado (especificação → plano → agentes → testes → revisão humana) com Claude Code, MCPs e agentes customizados: a IA acelera, mas arquitetura, revisão e qualidade (TDD) são minhas.',
     experiencia: 'Experiência',
     projetos: 'Projetos',
     habilidades: 'Habilidades',
@@ -120,9 +125,9 @@ export type Dicionario = typeof pt;
 
 const en: Dicionario = {
   meta: {
-    titulo: 'João Pedro Teixeira — Full Stack Developer · AI-Assisted Engineering',
+    titulo: 'João Pedro Teixeira — Full Stack Developer · AI-Native Engineering',
     descricao:
-      'Full stack developer with 4+ years building web products from Design System to API: Vue/Nuxt, React/Next, TypeScript and C#/.NET, with AI in the workflow and a focus on testing and quality.',
+      'Full stack developer · AI-Native Engineering. 4+ years building web products from Design System to API: Vue/Nuxt, React, TypeScript and C#/.NET, with Claude Code, AI agents and MCP at the core of the workflow and a focus on testing and quality.',
     locale: 'en_US',
     htmlLang: 'en',
   },
@@ -138,9 +143,9 @@ const en: Dicionario = {
   },
   hero: {
     local: 'Lins, Brazil · remote',
-    frases: ['Full Stack Developer', 'Vue.js · Nuxt · TypeScript', 'React · Next.js · Tailwind', 'C# · .NET · REST APIs', 'Claude Code · Cursor · AI'],
+    frases: ['Full Stack Developer', 'AI-Native Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · REST APIs', 'Claude Code · AI Agents · MCP'],
     frasesSr:
-      'Full Stack Developer — Vue.js, Nuxt, TypeScript, React, Next.js, Tailwind, C#, .NET, REST APIs, Claude Code, Cursor and AI',
+      'Full Stack Developer · AI-Native Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents and MCP',
     pitch: 'I build web products from Design System to API — with AI at the core of my workflow and me in charge of quality.',
     verProjetos: 'See projects',
     baixarCv: 'Download resume',
@@ -153,9 +158,14 @@ const en: Dicionario = {
     linha1: 'A little',
     linha2: 'about me.',
     paragrafos: [
-      "I'm a full stack developer with 4+ years building web products, from Design System to API. My foundation is front-end — Vue.js, Nuxt, React, Next.js and TypeScript — with a focus on performance, accessibility and maintainable code, backed by TDD and automated testing (Jest, Cypress).",
-      'These days I also work on the back end with C#/.NET and REST APIs, owning the integration between the layers.',
-      'AI is a core part of my workflow: coding agents like Claude Code and Cursor help me prototype, refactor and generate tests — while I stay in charge of architecture, review and quality.',
+      "I'm a full stack developer with 4+ years building web products — with AI at the core of how I build.",
+      "At Mercado Eletrônico, a B2B procurement platform, I've worked on three fronts: the product's dashboard and main screens (Home team), the platform's Design System (EDS, including the new Vue 3 version) and, today, full stack development on the Accounts Payable and Invoice Automation team, where I adapted the tax journeys to Brazil's Tax Reform. I use Vue/Nuxt on the front end and C#/.NET on the back end.",
+    ],
+    iaTitulo: 'I was using AI in development before it became the industry standard',
+    ia: [
+      'A structured agentic workflow: spec → plan → implementation with agents → tests → human review.',
+      'I customize the tooling: code review skills, MCPs (Jira, Playwright), agents that follow merge requests and project instructions that keep the code consistent.',
+      'AI speeds things up, but architecture, review and quality are on me: TDD and tests for everything that gets generated.',
     ],
     entregasTitulo: 'What I deliver',
     entregas: [
@@ -166,7 +176,7 @@ const en: Dicionario = {
     ],
     stats: [
       { valor: '4+ years', legenda: 'building web products' },
-      { valor: 'Design System', legenda: 'built from scratch, still evolving' },
+      { valor: 'Design System', legenda: 'kicked off EletroDS Next in Vue 3' },
       { valor: 'Vue · React · .NET', legenda: 'from front end to API' },
     ],
   },
@@ -202,7 +212,7 @@ const en: Dicionario = {
     linha1: "Let's",
     linha2: 'talk?',
     texto:
-      "Open to opportunities as a Full Stack / AI-Assisted Developer — and always happy to talk Vue, .NET, Design Systems and AI in software development.",
+      "Open to opportunities as a Full Stack / AI-Native Developer — and always happy to talk Vue, .NET, Design Systems and AI in software development.",
     copiar: 'Copy',
     copiado: 'Copied!',
     copiadoStatus: 'Email copied to clipboard',
@@ -221,7 +231,7 @@ const en: Dicionario = {
     tituloPagina: 'João Pedro Teixeira — Resume',
     resumoTitulo: 'Summary',
     resumo:
-      'Full stack developer with 4+ years building web products, from Design System to API. Strong front-end foundation with Vue.js, Nuxt, React, Next.js and TypeScript, also working on the back end with C#/.NET and REST APIs. I use AI (Claude Code, Cursor) at the core of my workflow to prototype, refactor and generate tests — with human review and a focus on quality, TDD, accessibility and performance.',
+      'Full stack developer with 4+ years building web products, with AI at the core of how I build. At Mercado Eletrônico (B2B procurement), I worked on the product dashboard and the platform Design System (including EletroDS Next in Vue 3), and now work full stack on Accounts Payable with Vue/Nuxt and C#/.NET. Structured agentic workflow (spec → plan → agents → tests → human review) with Claude Code, MCPs and custom agents: AI speeds things up, but architecture, review and quality (TDD) are on me.',
     experiencia: 'Experience',
     projetos: 'Projects',
     habilidades: 'Skills',

@@ -16,17 +16,17 @@ export const skills: Record<Lang, Grupo[]> = {
   pt: [
     {
       categoria: 'Front-end',
-      diaADia: ['Vue.js', 'Nuxt', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Design System'],
+      diaADia: ['Vue.js', 'Nuxt', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Design System', 'Design tokens', 'Figma'],
       jaUsei: ['React', 'Next.js', 'Pinia'],
     },
     {
       categoria: 'Backend',
-      diaADia: ['C#', '.NET', 'APIs REST', 'Integração front ↔ API'],
+      diaADia: ['C#', '.NET', 'APIs REST', 'Integração front ↔ API', 'Observabilidade'],
       jaUsei: ['Node.js'],
     },
     {
-      categoria: 'AI-Assisted Engineering',
-      diaADia: ['Claude Code', 'Cursor', 'Agentes de código', 'Refatoração e testes com IA', 'Revisão humana'],
+      categoria: 'AI-Native Engineering',
+      diaADia: ['Claude Code', 'Cursor', 'Agentes de código', 'MCP (Jira, Playwright)', 'Skills e agentes customizados', 'Agentes em merge requests', 'Refatoração e testes com IA', 'Revisão humana'],
       jaUsei: [],
     },
     {
@@ -38,17 +38,17 @@ export const skills: Record<Lang, Grupo[]> = {
   en: [
     {
       categoria: 'Front end',
-      diaADia: ['Vue.js', 'Nuxt', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Design System'],
+      diaADia: ['Vue.js', 'Nuxt', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Design System', 'Design tokens', 'Figma'],
       jaUsei: ['React', 'Next.js', 'Pinia'],
     },
     {
       categoria: 'Back end',
-      diaADia: ['C#', '.NET', 'REST APIs', 'Front end ↔ API integration'],
+      diaADia: ['C#', '.NET', 'REST APIs', 'Front end ↔ API integration', 'Observability'],
       jaUsei: ['Node.js'],
     },
     {
-      categoria: 'AI-Assisted Engineering',
-      diaADia: ['Claude Code', 'Cursor', 'Coding agents', 'AI-assisted refactoring and testing', 'Human review'],
+      categoria: 'AI-Native Engineering',
+      diaADia: ['Claude Code', 'Cursor', 'Coding agents', 'MCP (Jira, Playwright)', 'Custom skills and agents', 'Merge request agents', 'AI-driven refactoring and testing', 'Human review'],
       jaUsei: [],
     },
     {

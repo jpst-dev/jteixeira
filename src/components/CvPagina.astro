@@ -14,7 +14,7 @@ const tx = dic.cv;
 const experiencias = await experienciasDoIdioma(lang);
 const projetos = (await projetosDoIdioma(lang))
   .filter((p) => p.data.linkDemo)
-  .slice(0, 3);
+  .slice(0, 2);
 const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\/$/, '');
 ---
 
@@ -30,7 +30,7 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
     <main class="cv">
       <header>
         <h1>João Pedro Teixeira</h1>
-        <p class="titulo">Full Stack Developer · AI-Assisted Engineering</p>
+        <p class="titulo">Full Stack Developer · AI-Native Engineering</p>
         <p class="contato">
           <a href={`mailto:${contato.email}`}>{contato.email}</a>
           <span data-telefone hidden></span>
@@ -48,13 +48,16 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
 
       <section>
         <h2>{tx.experiencia}</h2>
-        {experiencias.map(({ data }) => (
+        {experiencias.map(({ data }, i) => (
           <article class="item">
             <div class="linha">
               <h3>{data.cargo} <span class="sub">· {data.empresa}</span></h3>
               <span class="periodo">{formatPeriodo(data.inicio, data.fim, lang)}</span>
             </div>
-            <p class="local">{data.local}</p>
+            {/* Cargos seguidos na mesma empresa e local: o local aparece só no primeiro. */}
+            {(i === 0 || experiencias[i - 1].data.empresa !== data.empresa || experiencias[i - 1].data.local !== data.local) && (
+              <p class="local">{data.local}</p>
+            )}
             <ul>
               {data.bullets.map((b) => <li>{b}</li>)}
             </ul>
@@ -133,14 +136,14 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
       body {
         font-family: 'Inter Variable', system-ui, sans-serif;
         color: #18181b;
-        font-size: 8.9pt;
-        line-height: 1.33;
+        font-size: 8.5pt;
+        line-height: 1.27;
       }
       .cv {
         width: 210mm;
         min-height: 297mm;
         margin: 0 auto;
-        padding: 10mm 14mm;
+        padding: 8mm 14mm 4mm;
         background: #fff;
       }
       @media print {
@@ -154,8 +157,8 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
       }
       header {
         border-bottom: 2px solid #42d392;
-        padding-bottom: 3.5mm;
-        margin-bottom: 3.2mm;
+        padding-bottom: 3mm;
+        margin-bottom: 2.8mm;
       }
       h1 {
         font-size: 21pt;
@@ -187,7 +190,7 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
       }
       section + section,
       .colunas {
-        margin-top: 3mm;
+        margin-top: 2.5mm;
       }
       h2 {
         font-size: 8.4pt;
@@ -195,7 +198,7 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: #15803d;
-        margin-bottom: 1.6mm;
+        margin-bottom: 1.3mm;
       }
       h2.espaco {
         margin-top: 3mm;
@@ -209,7 +212,7 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
         color: #3f3f46;
       }
       .item + .item {
-        margin-top: 1.8mm;
+        margin-top: 1.5mm;
       }
       .linha {
         display: flex;
@@ -250,7 +253,7 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
       }
       .colunas {
         display: grid;
-        grid-template-columns: 1fr 1.25fr;
+        grid-template-columns: 1fr 1.6fr;
         gap: 7mm;
       }
       .colunas section + section {
@@ -260,7 +263,7 @@ const semProtocolo = (url: string) => url.replace(/^https?:\/\//, '').replace(/\
         margin-top: 1.4mm;
       }
       .certs {
-        font-size: 8.3pt;
+        font-size: 8.1pt;
       }
     </style>
   </body>
