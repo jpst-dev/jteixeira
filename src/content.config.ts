@@ -17,6 +17,8 @@ const projetos = defineCollection({
     // Rótulo curto mostrado na vitrine ("Produto no ar", "Ferramenta desktop"...).
     tipo: z.string(),
     imagens: z.array(z.string()).default([]),
+    // Texto alternativo de cada imagem, na mesma ordem de `imagens` (sem ele, vale o genérico).
+    legendas: z.array(z.string()).optional(),
   }),
 });
 
@@ -30,6 +32,7 @@ const projetosEn = defineCollection({
     solucao: z.string(),
     tipo: z.string(),
     papel: z.string(),
+    legendas: z.array(z.string()).optional(),
   }),
 });
 

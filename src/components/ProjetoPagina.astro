@@ -18,7 +18,7 @@ interface Props {
 const { projeto, proximo } = Astro.props;
 const lang = langDe(Astro.url.pathname);
 const tx = t(lang).projetos;
-const { titulo, papel, stack, imagens, problema, solucao, linkRepo, linkDemo } = projeto.data;
+const { titulo, papel, stack, imagens, legendas, problema, solucao, linkRepo, linkDemo } = projeto.data;
 const { Content } = await render(projeto.conteudo);
 ---
 
@@ -54,7 +54,7 @@ const { Content } = await render(projeto.conteudo);
 
     <div class="max-w-4xl mx-auto px-4 sm:px-6 pb-24">
       {imagens.length > 0 ? (
-        <ProjetoGaleria titulo={titulo} imagens={imagens} />
+        <ProjetoGaleria titulo={titulo} imagens={imagens} legendas={legendas} />
       ) : (
         <div data-reveal>
           <ProjetoThumb titulo={titulo} class="rounded-2xl border border-border" />

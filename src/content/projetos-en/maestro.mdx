@@ -1,0 +1,50 @@
+---
+titulo: "Maestro"
+resumo: "A desktop app for working with several Claude Code sessions at once, across several repositories, with a board that tracks each task until the PR is merged."
+problema: "Working with coding agents means having several sessions open at once: one fixing a bug, another waiting for review, another asking to run a command. In a regular terminal it is hard to tell which tab belongs to which project and which one is stuck waiting for you, and the PR status (CI, reviews, conflicts) lives in another window."
+solucao: "A lightweight, customizable desktop app built with Tauri 2, where each task runs in its own tab with the real Claude Code in a terminal and, if I want, in a separate git worktree. Each session's status comes from Claude Code hooks, and a kanban-style board combines it with the status of the GitHub PR or GitLab MR, from the first line of code to the merge. I built Maestro for my own work with agents, and today it is the main tool I use every day, on Windows."
+tipo: "Desktop app"
+papel: "Creator: architecture, Rust backend, React interface, GitHub, GitLab and Jira integrations, tests and the cross-platform CI and release pipeline."
+legendas:
+  - "Maestro in chat mode: sessions grouped by project in the sidebar, a card asking for approval to run a commit and the session summary on the right"
+  - "Maestro board with sessions in columns: working, needs you, in review, ready to merge and merged, each card showing CI and PR status"
+  - "Maestro terminal with Claude Code working on a task, with the session summary next to it"
+  - "New task dialog filled in from a GitHub issue, with the first prompt, permission mode, model and effort"
+  - "Maestro code editor showing the diff Claude made to a file, with the list of changes next to it"
+  - "Maestro first-run setup checking Claude Code, sign-in, Git and Git Bash on the computer"
+---
+
+## Overview
+
+Maestro is a desktop interface for working with several Claude Code sessions at once, across several repositories. The goal was a lightweight, customizable app where a glance tells me which session belongs to which project and which one is waiting for me: each project has a color and a short code, shown in the sidebar, the tabs and the header. Today it is the main tool I use every day, and the next step is bringing it to my team.
+
+## Features
+
+- **One tab per task**: each task runs the real Claude Code in a terminal and, if I want, in a separate git worktree. Sign-in, commands, MCPs and `CLAUDE.md` work as usual.
+- **Status of every session**: Working, Needs you, Done and Error, with a shortcut that jumps to the session that has been waiting the longest and a system notification when the app is in the background.
+- **Terminal or chat**: the same conversation can be shown as a terminal or as a chat, with cards to approve commands or answer Claude's questions.
+- **Board up to the merge**: a kanban-style board combines Claude's status with the PR (GitHub) or MR (GitLab), including CI, reviews and conflicts. When CI fails, the app sends the log to Claude so it can fix it.
+- **New task from an issue**: from a GitHub, GitLab or Jira issue, Maestro creates the branch and the worktree, and Claude starts by reading the issue.
+- **Code next to the conversation**: an editor with diffs, the project tree and the changes since the last commit.
+- **Plan usage limits** always visible in the bottom bar.
+- **Signed automatic updates** and installers for Windows, macOS and Linux.
+
+## Technical decisions
+
+- **Tauri 2 instead of Electron**: the Rust backend handles terminals, Git and integrations, and the React and TypeScript interface runs in the system webview. The result is a much lighter app than an Electron equivalent.
+- **Status from Claude Code hooks**: each session's status comes from events Claude Code itself emits, not from heuristics over the terminal output. Each status has an icon with its own shape, not just a color.
+- **A real terminal under the chat**: the chat is another way to view the same session (xterm.js in terminal mode). Claude keeps running, so switching modes loses nothing.
+- **Careful with worktrees**: before removing a worktree, the app checks what would be lost, such as uncommitted changes, commits not pushed to the server and ignored files that only exist there (a `.env`, for example).
+- **Tokens out of files**: integration credentials are kept in the system vault (Windows Credential Manager, macOS Keychain).
+- **Browser preview**: the interface also runs without Tauri, with a mock backend and sample data. That is how I work on the visuals and how the project screenshots are generated.
+- **CI and releases on GitHub Actions**: frontend tests with Vitest and Rust backend tests, with the Windows, macOS and Linux installers built by the release pipeline.
+
+## Next steps
+
+- Bring Maestro to my team.
+
+## What I learned
+
+- Building a desktop app with Tauri, splitting the work between a Rust backend and a web interface.
+- Integrating with a third-party tool through the extension points it offers (hooks) instead of parsing its output.
+- Designing an interface for following many tasks in parallel, where what needs attention comes first.
