@@ -11,6 +11,9 @@ const lang = langDe(Astro.url.pathname);
 const tx = t(lang).projetos;
 const { vitrine, outros } = dividirVitrine(await projetosDoIdioma(lang));
 const numero = (i: number) => String(i + 1).padStart(2, '0');
+// Em "Outros projetos" aparecem só os primeiros; o resto abre no botão, para a grade não crescer demais.
+const OUTROS_VISIVEIS = 3;
+const extras = outros.length - OUTROS_VISIVEIS;
 ---
 
 <section id={secoes[lang].projetos} class="max-w-6xl mx-auto px-4 sm:px-6 py-24 sm:py-32">
@@ -24,8 +27,40 @@ const numero = (i: number) => String(i + 1).padStart(2, '0');
     <div class="mt-20 border-t border-border pt-10">
       <h3 class="font-mono text-sm text-subtle">{tx.outros}</h3>
       <div class="mt-5 grid gap-6 md:grid-cols-3" data-reveal-group>
-        {outros.map((projeto) => <ProjetoCard projeto={projeto} />)}
+        {outros.map((projeto, i) =>
+          i < OUTROS_VISIVEIS ? (
+            <ProjetoCard projeto={projeto} />
+          ) : (
+            <div data-projeto-extra hidden class="contents">
+              <ProjetoCard projeto={projeto} />
+            </div>
+          ),
+        )}
       </div>
+      {extras > 0 && (
+        <div class="mt-8 flex justify-center">
+          <button
+            type="button"
+            data-projetos-expandir
+            aria-expanded="false"
+            data-texto-abrir={`${tx.verTodos} (+${extras})`}
+            data-texto-fechar={tx.verMenos}
+            class="rounded-xl border border-border px-5 py-2.5 font-mono text-sm text-muted transition-colors hover:border-accent hover:text-accent"
+          >
+            {`${tx.verTodos} (+${extras})`}
+          </button>
+        </div>
+      )}
     </div>
   )}
 </section>
+
+<script>
+  const botao = document.querySelector<HTMLButtonElement>('[data-projetos-expandir]');
+  botao?.addEventListener('click', () => {
+    const abrir = botao.getAttribute('aria-expanded') !== 'true';
+    for (const el of document.querySelectorAll<HTMLElement>('[data-projeto-extra]')) el.hidden = !abrir;
+    botao.setAttribute('aria-expanded', String(abrir));
+    botao.textContent = (abrir ? botao.dataset.textoFechar : botao.dataset.textoAbrir) ?? '';
+  });
+</script>
