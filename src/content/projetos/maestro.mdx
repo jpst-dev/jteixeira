@@ -1,0 +1,54 @@
+---
+titulo: "Maestro"
+resumo: "App desktop para trabalhar com várias sessões do Claude Code ao mesmo tempo, em vários repositórios, com um quadro que acompanha cada tarefa até o merge do PR."
+problema: "Quem trabalha com agentes de código acaba com várias sessões abertas ao mesmo tempo: uma corrigindo um bug, outra esperando review, outra pedindo para rodar um comando. Num terminal comum é difícil saber qual aba é de qual projeto e qual está parada esperando por você, e o estado do PR (CI, reviews, conflitos) fica em outra janela."
+solucao: "Um app desktop em Tauri 2, leve e personalizável, em que cada tarefa roda numa aba própria com o Claude Code de verdade num terminal e, se eu quiser, numa git worktree separada. O estado de cada sessão vem dos hooks do Claude Code, e um quadro no estilo kanban junta esse estado com o do PR no GitHub ou do MR no GitLab, da primeira linha de código até o merge. Criei o Maestro para o meu próprio trabalho com agentes, e hoje ele é a ferramenta principal que uso no dia a dia, no Windows."
+stack: ["Tauri 2 (Rust)", "React", "TypeScript", "xterm.js", "CodeMirror", "Vitest", "GitHub Actions"]
+papel: "Criador do projeto: arquitetura, backend em Rust, interface em React, integrações com GitHub, GitLab e Jira, testes e pipeline de CI e releases multiplataforma."
+linkRepo: "https://github.com/jpst-dev/maestro"
+imagens: ["/projetos/maestro.webp", "/projetos/maestro-quadro.webp", "/projetos/maestro-terminal.webp", "/projetos/maestro-nova-tarefa.webp", "/projetos/maestro-codigo.webp", "/projetos/maestro-primeiro-uso.webp"]
+legendas:
+  - "Maestro em modo chat: sessões agrupadas por projeto na barra lateral, um cartão pedindo aprovação para rodar um commit e o resumo da sessão à direita"
+  - "Quadro do Maestro com as sessões em colunas: trabalhando, precisa de você, em revisão, pronto para merge e mergeado, cada cartão com o status do CI e do PR"
+  - "Terminal do Maestro com o Claude Code trabalhando numa tarefa, com o resumo da sessão ao lado"
+  - "Diálogo de nova tarefa preenchido a partir de uma issue do GitHub, com o primeiro pedido, o modo de permissão, o modelo e o esforço"
+  - "Editor de código do Maestro mostrando a diferença que o Claude fez num arquivo, com a lista de alterações ao lado"
+  - "Configuração inicial do Maestro conferindo Claude Code, login, Git e Git Bash no computador"
+ordem: 1
+tipo: "App desktop"
+---
+
+## Visão geral
+
+O Maestro é uma interface desktop para trabalhar com várias sessões do Claude Code ao mesmo tempo, em vários repositórios. A ideia era um app leve e personalizável em que desse para bater o olho e saber qual sessão é de qual projeto e qual está esperando por mim: cada projeto tem cor e sigla, que aparecem na barra lateral, nas abas e no cabeçalho. Hoje é a ferramenta principal que uso no dia a dia, e o próximo passo é levá-lo para o meu time.
+
+## Funcionalidades
+
+- **Uma aba por tarefa**: cada tarefa roda com o Claude Code de verdade num terminal e, se eu quiser, numa git worktree separada. Login, comandos, MCPs e `CLAUDE.md` funcionam como sempre.
+- **Estado de cada sessão**: Trabalhando, Precisa de você, Terminou e Erro, com um atalho que leva direto à sessão que espera há mais tempo e notificação do sistema quando o app está em segundo plano.
+- **Terminal ou chat**: a mesma conversa aparece como terminal ou como chat, com cartões para aprovar comandos ou responder perguntas do Claude.
+- **Quadro até o merge**: um quadro no estilo kanban junta o estado do Claude com o do PR (GitHub) ou MR (GitLab), com CI, reviews e conflitos. Quando o CI falha, o app manda o log ao Claude para ele corrigir.
+- **Nova tarefa a partir de uma issue**: a partir de uma issue do GitHub, GitLab ou Jira, o Maestro já cria a branch e a worktree, e o Claude abre lendo a issue.
+- **Código ao lado da conversa**: editor com diff, árvore do projeto e alterações desde o último commit.
+- **Limites de uso do plano** sempre visíveis na barra de baixo.
+- **Atualização automática assinada** e instaladores para Windows, macOS e Linux.
+
+## Decisões técnicas
+
+- **Tauri 2 em vez de Electron**: o backend em Rust cuida dos terminais, do Git e das integrações, e a interface em React e TypeScript roda na webview do sistema. O resultado é um app bem mais leve que um equivalente em Electron.
+- **Estado pelos hooks do Claude Code**: o status de cada sessão vem dos eventos que o próprio Claude Code dispara, não de heurística em cima da saída do terminal. Cada estado tem um ícone com forma própria, não só cor.
+- **Terminal de verdade por baixo do chat**: o chat é outra forma de ver a mesma sessão (xterm.js no modo terminal). O Claude continua rodando, então trocar de modo não perde nada.
+- **Worktrees com cuidado**: antes de remover uma worktree, o app confere o que se perderia, como alterações sem commit, commits que não foram para o servidor e arquivos ignorados que só existem ali (um `.env`, por exemplo).
+- **Tokens fora de arquivos**: as credenciais das integrações ficam no cofre do sistema (Gerenciador de Credenciais do Windows, Keychain do macOS).
+- **Prévia no navegador**: a interface também roda sem o Tauri, com um backend simulado e dados de exemplo. É assim que trabalho no visual e que os prints do projeto são gerados.
+- **CI e releases no GitHub Actions**: testes do frontend com Vitest e do backend em Rust, e os instaladores para Windows, macOS e Linux gerados pelo pipeline de release.
+
+## Próximos passos
+
+- Levar o Maestro para o meu time.
+
+## Aprendizados
+
+- Construir um app desktop com Tauri, dividindo o trabalho entre um backend em Rust e uma interface web.
+- Integrar com uma ferramenta de terceiros pelos pontos de extensão que ela oferece (hooks), em vez de interpretar a saída dela.
+- Desenhar uma interface para acompanhar muitas tarefas em paralelo, em que o que precisa de atenção aparece primeiro.

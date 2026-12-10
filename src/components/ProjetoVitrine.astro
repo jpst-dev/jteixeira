@@ -15,7 +15,7 @@ interface Props {
 
 // Uma linha da vitrine: print grande de um lado e o resumo do outro (empilhados no celular).
 const { projeto, numero, invertido = false } = Astro.props;
-const { titulo, resumo, stack, imagens, tipo } = projeto.data;
+const { titulo, resumo, stack, imagens, legendas, tipo } = projeto.data;
 const tags = stack.slice(0, 3);
 const lang = langDe(Astro.url.pathname);
 const tx = t(lang).projetos;
@@ -30,7 +30,7 @@ const href = rotaProjeto(lang, projeto.id);
     aria-hidden="true"
     class:list={['group card block rounded-2xl p-2 transition duration-300 hover:border-border-strong', invertido && 'md:order-2']}
   >
-    <ProjetoThumb titulo={titulo} imagem={imagens[0]} />
+    <ProjetoThumb titulo={titulo} imagem={imagens[0]} alt={legendas?.[0]} />
   </a>
   <div>
     <p class="font-mono text-xs text-subtle">{numero} · {tipo}</p>
