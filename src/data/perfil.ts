@@ -63,12 +63,12 @@ type Formacao = { curso: string; instituicao: string; periodo: string };
 
 export const formacao: Record<Lang, Formacao[]> = {
   pt: [
-    { curso: 'CST em Tecnologia da Informação', instituicao: 'UNIGRANDE', periodo: '2025 — 2027 · cursando' },
-    { curso: 'Tecnólogo em Tecnologia da Informação', instituicao: 'FATEC-SP', periodo: '2020 — 2022 · trancado' },
+    { curso: 'CST em Gestão da Tecnologia da Informação', instituicao: 'UNIGRANDE', periodo: '2025 — 2027 · cursando' },
+    { curso: 'Tecnólogo em Tecnologia da Informação', instituicao: 'FATEC-SP', periodo: '2020 — 2022 · 2 anos concluídos' },
   ],
   en: [
-    { curso: 'Associate Degree in Information Technology', instituicao: 'UNIGRANDE', periodo: '2025 — 2027 · in progress' },
-    { curso: 'Associate Degree in Information Technology', instituicao: 'FATEC-SP', periodo: '2020 — 2022 · on hold' },
+    { curso: 'Associate Degree in IT Management', instituicao: 'UNIGRANDE', periodo: '2025 — 2027 · in progress' },
+    { curso: 'Associate Degree in Information Technology', instituicao: 'FATEC-SP', periodo: '2020 — 2022 · 2 years completed' },
   ],
 };
 
