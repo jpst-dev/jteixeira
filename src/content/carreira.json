@@ -8,38 +8,40 @@
     "inicio": "2026-03",
     "descricao": "Time APIA (Accounts Payable and Invoice Automation): jornada do pedido ao pagamento numa plataforma de compras B2B usada por grandes empresas, cobrindo pré-pedido, pedido, nota fiscal e recebimentos.",
     "bullets": [
-      "Adaptei as jornadas de pedido e nota fiscal à Reforma Tributária (IBS, CBS e IS), com regras fiscais novas atravessando front-end e back-end.",
-      "Desenvolvo full stack: interfaces em Vue.js/Nuxt e APIs REST em C#/.NET.",
-      "Implementei controle de acesso a documentos e melhorei a observabilidade dos serviços.",
-      "IA no centro do desenvolvimento, que eu já usava antes de virar padrão na empresa: Claude Code com skills de code review, MCPs (Jira, Playwright) e agentes que acompanham merge requests, sempre com revisão humana e testes."
+      "Adequei 12 jornadas de compra (pré-pedido, pedido e nota fiscal) à Reforma Tributária 2027, com um novo motor de cálculo de IBS/CBS/IS parametrizável por vigência, entregue em ~2,5 meses, antes da vigência legal.",
+      "Fechei uma brecha de acesso indevido a documentos em 6 transações, centralizando a autorização numa camada comum com liberação por feature flag e rollback sem deploy.",
+      "Instrumentei 3 front-ends com Grafana Faro (RUM), capturando erros de client-side e Web Vitals e ligando cada clique ao trace do back-end.",
+      "Full stack (Vue.js/Nuxt e C#/.NET) com IA no fluxo: Claude Code com skills de code review, MCPs (Jira, Playwright) e agentes em merge requests, com revisão humana e testes."
     ],
     "tags": [
       "Vue.js",
       "Nuxt",
       "C#/.NET",
       "Reforma Tributária",
+      "Grafana Faro",
+      "Feature flags",
       "Claude Code",
-      "MCP",
-      "Observabilidade"
+      "MCP"
     ],
     "en": {
       "cargo": "Full Stack Developer · APIA Team",
       "local": "São Paulo, Brazil · remote",
       "descricao": "APIA team (Accounts Payable and Invoice Automation): the order-to-payment journey on a B2B procurement platform used by large enterprises, covering pre-orders, orders, invoices and receipts.",
       "bullets": [
-        "Adapted the order and invoice journeys to Brazil’s Tax Reform (IBS, CBS and IS), with new tax rules running across front end and back end.",
-        "Full stack development: Vue.js/Nuxt interfaces and C#/.NET REST APIs.",
-        "Implemented document access control and improved service observability.",
-        "AI at the core of development, which I was already using before it became the company standard: Claude Code with code review skills, MCPs (Jira, Playwright) and agents that follow merge requests, always with human review and tests."
+        "Adapted 12 purchasing journeys (pre-orders, orders and invoices) to Brazil’s 2027 Tax Reform, with a new IBS/CBS/IS tax engine configurable by effective date, delivered in ~2.5 months, ahead of the legal deadline.",
+        "Closed a document access gap in 6 transactions by centralizing authorization in a shared layer, behind a feature flag with no-deploy rollback.",
+        "Instrumented 3 front ends with Grafana Faro (RUM), capturing client errors and Web Vitals and linking each click to its back-end trace.",
+        "Full stack (Vue.js/Nuxt and C#/.NET) with AI in the workflow: Claude Code with code review skills, MCPs (Jira, Playwright) and merge request agents, with human review and tests."
       ],
       "tags": [
         "Vue.js",
         "Nuxt",
         "C#/.NET",
         "Tax Reform",
+        "Grafana Faro",
+        "Feature flags",
         "Claude Code",
-        "MCP",
-        "Observability"
+        "MCP"
       ]
     }
   },
@@ -53,15 +55,14 @@
     "fim": "2026-03",
     "descricao": "Time responsável pelo Design System de toda a plataforma de compras B2B, a biblioteca de componentes usada por todos os times de produto.",
     "bullets": [
-      "Desenvolvi e evoluí componentes complexos: grid de dados, filtros, sidebar, select, tabs e inputs, além dos widgets de dashboard e analytics.",
-      "Participei da atualização da paleta de cores e dos design tokens da plataforma.",
-      "Ajudei a iniciar o EletroDS Next em Vue 3: criei os tokens, o bloco de login e o componente base de layout.",
-      "Trabalho a partir do Figma, com documentação e testes automatizados em Cypress.",
-      "Já usava IA no dia a dia para gerar testes, documentação e refatorações, sempre com revisão."
+      "Evoluí o Toolkit (Vue 2), design system base de 35+ aplicações, com 130+ merge requests: criei a lib de Dashboard, componentes como Bullet e Dual List e removi o Bootstrap de 5 componentes.",
+      "Contribuí com o EletroDS Next (Vue 3/Nuxt UI), já adotado por 14 projetos, criando os design tokens, o bloco de Login, o layout base modular e os componentes Select Multiple e Input com máscara.",
+      "Migrei testes de componentes de Jest para Cypress e atualizei dependências críticas (ApexCharts), reduzindo dívida técnica."
     ],
     "tags": [
       "Vue.js",
       "Vue 3",
+      "Nuxt UI",
       "Design System",
       "Design tokens",
       "Figma",
@@ -72,11 +73,9 @@
       "local": "São Paulo, Brazil · remote",
       "descricao": "Team responsible for the Design System of the whole B2B procurement platform: the component library used by every product team.",
       "bullets": [
-        "Built and evolved complex components: data grid, filters, sidebar, select, tabs and inputs, plus the dashboard and analytics widgets.",
-        "Took part in updating the platform’s color palette and design tokens.",
-        "Helped kick off EletroDS Next in Vue 3: built the tokens, the login block and the base layout component.",
-        "Worked from Figma, with documentation and automated tests in Cypress.",
-        "Already used AI day to day to generate tests, documentation and refactorings, always with review."
+        "Evolved the Toolkit (Vue 2), the base design system of 35+ applications, with 130+ merge requests: built the Dashboard library, components such as Bullet and Dual List, and removed Bootstrap from 5 components.",
+        "Contributed to EletroDS Next (Vue 3/Nuxt UI), already adopted by 14 projects, building the design tokens, the Login block, the modular base layout and the Select Multiple and masked Input components.",
+        "Migrated component tests from Jest to Cypress and upgraded critical dependencies (ApexCharts), reducing technical debt."
       ]
     }
   },
@@ -90,10 +89,9 @@
     "fim": "2023-12",
     "descricao": "Time responsável pelas telas de entrada da plataforma de compras B2B: dashboard e acompanhamento de requisições, pedidos, contratos, notas fiscais e fornecedores.",
     "bullets": [
-      "Desenvolvi o dashboard personalizável, com widgets que o usuário arrasta e redimensiona, gráficos e grids configuráveis.",
-      "Construí filtros sugeridos e de múltiplos valores e o acompanhamento de pendências de compra e aprovação.",
-      "Integrei as telas às APIs do back-end, com internacionalização (i18n) e testes em Cypress.",
-      "Contribuí com componentes da biblioteca compartilhada da empresa, o que me levou ao time de Design System."
+      "Construí do zero a Home Dashboard personalizável (web e mobile, 6 idiomas): 3 painéis padrão com widgets arrastáveis e redimensionáveis, filtros e layout salvo por usuário.",
+      "Criei no design system a biblioteca com ~9 tipos de widget e redesenhei a navegação (sidebar para abas) com base em pesquisa com usuários.",
+      "Evoluí os grids com filtros salvos, múltiplos e sugeridos, colunas personalizadas e exportação, com i18n e testes em Cypress."
     ],
     "tags": [
       "Vue.js",
@@ -106,10 +104,9 @@
       "local": "São Paulo, Brazil · remote",
       "descricao": "Team responsible for the entry screens of the B2B procurement platform: the dashboard and tracking of requisitions, orders, contracts, invoices and suppliers.",
       "bullets": [
-        "Built the customizable dashboard, with widgets users can drag and resize, plus configurable charts and grids.",
-        "Built suggested and multi-value filters and the tracking of pending purchases and approvals.",
-        "Integrated the screens with the back-end APIs, with internationalization (i18n) and Cypress tests.",
-        "Contributed components to the company’s shared library, which led me to the Design System team."
+        "Built the customizable Home Dashboard from scratch (web and mobile, 6 languages): 3 default panels with draggable and resizable widgets, filters and per-user saved layouts.",
+        "Built a design system library with ~9 widget types and redesigned the navigation (sidebar to tabs) from user research.",
+        "Evolved data grids with saved, multi-value and suggested filters, custom columns and export, with i18n and Cypress tests."
       ]
     }
   },
@@ -122,9 +119,9 @@
     "inicio": "2020-12",
     "fim": "2022-06",
     "bullets": [
-      "Suporte técnico em TI, controle de estoque e requisições via SAP (ERP).",
-      "Monitoramento e análise de dados e sistemas.",
-      "Manutenção preventiva e corretiva de equipamentos."
+      "Resolvi chamados de suporte técnico, mantendo usuários e sistemas em operação.",
+      "Controlei estoque e requisições de TI via SAP (ERP), garantindo rastreabilidade dos equipamentos.",
+      "Executei manutenção preventiva e corretiva de equipamentos, reduzindo paradas por falhas."
     ],
     "tags": [
       "SAP",
@@ -134,9 +131,9 @@
       "cargo": "IT Apprentice",
       "local": "Lins, Brazil",
       "bullets": [
-        "IT support, inventory control and requests via SAP (ERP).",
-        "Monitoring and analysis of data and systems.",
-        "Preventive and corrective equipment maintenance."
+        "Handled IT support tickets, keeping users and systems running.",
+        "Managed IT inventory and requests via SAP (ERP), ensuring equipment traceability.",
+        "Performed preventive and corrective equipment maintenance, reducing downtime from failures."
       ],
       "tags": [
         "SAP",

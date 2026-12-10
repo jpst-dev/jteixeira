@@ -56,8 +56,8 @@ const pt = {
     ],
     stats: [
       { valor: '4+ anos', legenda: 'construindo produtos web' },
-      { valor: 'Design System', legenda: 'EletroDS Next iniciado em Vue 3' },
-      { valor: 'Vue · React · .NET', legenda: 'do front à API' },
+      { valor: '35+ aplicações', legenda: 'rodam no design system que evoluí' },
+      { valor: '12 jornadas', legenda: 'adaptadas à Reforma Tributária 2027' },
     ],
   },
   marquee: { aria: 'Tecnologias com que trabalho' },
@@ -176,8 +176,8 @@ const en: Dicionario = {
     ],
     stats: [
       { valor: '4+ years', legenda: 'building web products' },
-      { valor: 'Design System', legenda: 'kicked off EletroDS Next in Vue 3' },
-      { valor: 'Vue · React · .NET', legenda: 'from front end to API' },
+      { valor: '35+ apps', legenda: 'run on the design system I evolved' },
+      { valor: '12 journeys', legenda: 'adapted to Brazil’s 2027 Tax Reform' },
     ],
   },
   marquee: { aria: 'Technologies I work with' },
