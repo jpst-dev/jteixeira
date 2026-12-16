@@ -1,0 +1,45 @@
+---
+titulo: "Nightjar"
+resumo: "A Windows desktop app for voice and screen sharing, built for my group of friends, with a self-hosted Rust server and calls powered by LiveKit."
+problema: "My group of friends wanted voice calls and screen sharing that work well while we play games, on a server of our own, without depending on a big platform. Off-the-shelf apps are heavy, and screen sharing often stutters or arrives without the right sound."
+solucao: "A Tauri 2 desktop app with React, a Rust backend (accounts, invites, channels, chat and real-time presence) and LiveKit as the media server, all running on my PC and reached by my friends through Tailscale. Voice has an automatic noise gate, RNNoise suppression and global push-to-talk; screen sharing goes up to 1080p at 60 fps in AV1 or H.264. The group already uses it for our calls."
+tipo: "Desktop app"
+papel: "Creator: specification, architecture, Rust backend, desktop app, real-time media, tests, distribution with automatic updates and running the server."
+legendas:
+  - "Nightjar in a call in the Jogando room, watching Ana's live screen share (a sample racing game), with the people in the call below and the microphone, audio and share controls"
+  - "A call with four people: each one in a circle with a green ring when speaking, the channel list on the left and who is online on the right"
+  - "The geral text channel with the group's messages, a highlighted @ana mention and the new messages marker"
+  - "Screen share dialog with 30 or 60 fps, content type, AV1 or H.264 codec and the option to include audio"
+  - "Voice and audio settings: microphone and output, sensitivity with a meter and automatic threshold, volume, echo cancellation, noise suppression and microphone test"
+---
+
+## Overview
+
+Nightjar is a voice and screen sharing app for Windows, built for a small group of friends. The success criterion was simple: calls and screen sharing that work well while we play. The server runs on my PC, friends reach it through Tailscale, and the app updates itself with every new version.
+
+The screenshots use sample data, running the real app and server.
+
+## Features
+
+- **Voice rooms** with real-time presence, per-person volume from 0 to 200 %, mute and deafen, and a ring showing who is speaking.
+- **Clean voice**: a noise gate that adapts to background noise, strong noise suppression with RNNoise, and a mic test that records 5 seconds and plays them back.
+- **Push-to-talk and global hotkeys** for mute and deafen that work with the game in the foreground.
+- **Screen sharing** at 30 or 60 fps, up to 1080p, in AV1 or H.264, with sound from the shared window only, full screen and a detached mode.
+- **Chat**: text channels, a chat in every voice room, images, mentions with notifications and link previews.
+- **Administration**: invites with an expiry and a use limit, voice moderation, profiles with a photo and a server name.
+- **Signed automatic updates** and daily server backups.
+
+## Technical decisions
+
+- **A spike before the product**: the first week was a throwaway prototype to prove LiveKit on Windows, Tailscale and WebView2 with real measurements. That is where I found that my GPU's hardware video encoder stalled silently, so screen sharing uses software encoding, with AV1 as the default.
+- **LiveKit as the media server (SFU)** and a Rust backend of my own (axum and SQLite) for accounts, channels, chat and tokens. LiveKit is the source of truth for who is in each room, through webhooks and a periodic reconcile.
+- **Encoder watchdog**: if a share's video stops flowing, the app switches codec on its own instead of leaving viewers with a black screen.
+- **Types generated from Rust** with `ts-rs`, so the app and the server never disagree on the API's shape.
+- **Secure by default**: the server only listens locally, access goes through Tailscale's private network, link preview fetching is protected against SSRF and passwords use Argon2id.
+- **Structured AI-assisted development**: every stage had a spec, a plan and a results report, with the work split among agents and checked against the tests. There are about 1,900 tests in the app and 500 in the backend.
+
+## What I learned
+
+- Real-time media with WebRTC: codecs, hardware and software encoding, and how to measure what happens in a call.
+- Building a lightweight desktop app with Tauri, integrating with Windows in Rust (keyboard hooks, tray, notifications).
+- Running a real service for other people: migrations, backups, updates and feedback from real users.
