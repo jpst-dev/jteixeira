@@ -1,0 +1,49 @@
+---
+titulo: "Nightjar"
+resumo: "App desktop de voz e compartilhamento de tela para Windows, feito para o meu grupo de amigos, com servidor próprio em Rust e chamadas pelo LiveKit."
+problema: "Meu grupo de amigos queria chamadas de voz e compartilhamento de tela que funcionassem bem enquanto jogamos, num servidor nosso, sem depender de uma plataforma grande. Os apps prontos pesam, e o compartilhamento de tela costuma travar ou chegar sem o som certo."
+solucao: "Um app desktop em Tauri 2 com React, um backend em Rust (contas, convites, canais, chat e presença em tempo real) e o LiveKit como servidor de mídia, tudo rodando no meu PC e acessado pelos amigos via Tailscale. A voz tem portão de ruído automático, supressão com RNNoise e push-to-talk global; o compartilhamento de tela vai até 1080p a 60 fps em AV1 ou H.264. O grupo já usa nas nossas chamadas."
+stack: ["Tauri 2 (Rust)", "React", "TypeScript", "Rust (axum)", "SQLite", "LiveKit (WebRTC)", "Vitest", "Tailscale"]
+papel: "Criador do projeto: especificação, arquitetura, backend em Rust, app desktop, mídia em tempo real, testes, distribuição com atualização automática e operação do servidor."
+linkRepo: "https://github.com/jpst-dev/nightjar"
+imagens: ["/projetos/nightjar.webp", "/projetos/nightjar-chamada.webp", "/projetos/nightjar-chat.webp", "/projetos/nightjar-compartilhar.webp", "/projetos/nightjar-voz.webp"]
+legendas:
+  - "Nightjar numa chamada da sala Jogando, assistindo ao vivo à tela compartilhada por Ana (um jogo de corrida de exemplo), com as pessoas da chamada embaixo e os controles de microfone, áudio e compartilhamento"
+  - "Chamada com quatro pessoas: cada uma num círculo com o anel verde de quem está falando, a lista de canais à esquerda e quem está online à direita"
+  - "Canal de texto geral com mensagens do grupo, uma menção a @ana destacada e o marcador de novas mensagens"
+  - "Diálogo de compartilhar tela com fluidez de 30 ou 60 fps, tipo de conteúdo, codec AV1 ou H.264 e a opção de incluir áudio"
+  - "Configurações de voz e áudio: microfone e saída, sensibilidade com medidor e limite automático, volume, cancelamento de eco, supressão de ruído e teste de microfone"
+ordem: 4
+tipo: "App desktop"
+---
+
+## Visão geral
+
+O Nightjar é um app de voz e compartilhamento de tela para Windows, feito para um grupo pequeno de amigos. O critério de sucesso era simples: chamadas e compartilhamento de tela que funcionam bem enquanto a gente joga. O servidor roda no meu PC, os amigos chegam até ele pelo Tailscale, e o app se atualiza sozinho a cada versão nova.
+
+Os prints foram feitos com dados de exemplo, rodando o app e o servidor de verdade.
+
+## Funcionalidades
+
+- **Salas de voz** com presença em tempo real, volume de 0 a 200 % por pessoa, mudo e ensurdecer, e um anel que mostra quem está falando.
+- **Voz limpa**: portão de ruído que se ajusta ao barulho de fundo, supressão de ruído forte com RNNoise e teste de microfone que grava 5 segundos e toca de volta.
+- **Push-to-talk e atalhos globais** de mudo e ensurdecer, que funcionam com o jogo em primeiro plano.
+- **Compartilhamento de tela** a 30 ou 60 fps, até 1080p, em AV1 ou H.264, com o som só da janela compartilhada, tela cheia e modo destacado.
+- **Chat**: canais de texto, um chat em cada sala de voz, imagens, menções com notificação e prévia de links.
+- **Administração**: convites com prazo e limite de usos, moderação de voz, perfis com foto e nome do servidor.
+- **Atualização automática assinada** e backups diários do servidor.
+
+## Decisões técnicas
+
+- **Um spike antes do produto**: a primeira semana foi um protótipo descartável para provar LiveKit no Windows, Tailscale e WebView2 com medições reais. Foi ali que descobri que o codificador de vídeo por hardware da minha placa travava em silêncio, e por isso o compartilhamento usa codificação por software, com AV1 como padrão.
+- **LiveKit como servidor de mídia (SFU)** e um backend próprio em Rust (axum e SQLite) para contas, canais, chat e tokens. O LiveKit é a fonte da verdade sobre quem está em cada sala, com webhooks e uma reconciliação periódica.
+- **Vigia do codificador**: se o vídeo de um compartilhamento para de sair, o app troca de codec sozinho em vez de deixar quem assiste com a tela preta.
+- **Tipos gerados do Rust** com `ts-rs`, para que o app e o servidor nunca divirjam no formato da API.
+- **Segurança por padrão**: o servidor só escuta localmente, o acesso é pela rede privada do Tailscale, a busca de prévias de links é protegida contra SSRF e senhas usam Argon2id.
+- **Desenvolvimento com IA de forma estruturada**: cada etapa teve especificação, plano e relatório de resultados, com o trabalho dividido entre agentes e revisado contra os testes. São cerca de 1.900 testes no app e 500 no backend.
+
+## Aprendizados
+
+- Mídia em tempo real com WebRTC: codecs, codificação por hardware e software, e como medir o que acontece numa chamada.
+- Construir um app desktop leve com Tauri, integrando com o Windows em Rust (hooks de teclado, bandeja, notificações).
+- Operar um serviço de verdade para outras pessoas: migrações, backups, atualizações e o retorno de quem usa de verdade.

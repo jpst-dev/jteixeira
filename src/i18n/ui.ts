@@ -23,9 +23,9 @@ const pt = {
   },
   hero: {
     local: 'Lins, SP · remoto',
-    frases: ['Full Stack Software Engineer', 'Agentic Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · APIs REST', 'Claude Code · AI Agents · MCP'],
+    frases: ['Full Stack Software Engineer', 'Agentic Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · APIs REST', 'Rust · Tauri · SQLite', 'Claude Code · AI Agents · MCP'],
     frasesSr:
-      'Full Stack Software Engineer · Agentic Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents e MCP',
+      'Full Stack Software Engineer · Agentic Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Rust, Tauri, Claude Code, AI Agents e MCP',
     pitch: 'Construo produtos web do Design System à API — com IA no centro do fluxo e eu no controle da qualidade.',
     verProjetos: 'Ver projetos',
     baixarCv: 'Baixar CV',
@@ -40,6 +40,7 @@ const pt = {
     paragrafos: [
       'Sou desenvolvedor full stack com mais de 4 anos construindo produtos web — e com IA no centro de como eu desenvolvo.',
       'Passei por três frentes no Mercado Eletrônico, uma plataforma de compras B2B: o dashboard e as telas principais do produto (time Home), o Design System da plataforma (EDS, incluindo a nova versão em Vue 3) e, hoje, desenvolvimento full stack no time de Contas a Pagar e Automação de Notas, onde adaptei as jornadas fiscais à Reforma Tributária. Uso Vue/Nuxt no front e C#/.NET no back.',
+      'Não me prendo a uma linguagem: escolho a stack que resolve melhor o problema, não a que eu domino há mais tempo. Com a IA no fluxo, aprender uma tecnologia nova ficou rápido, e foi assim que entreguei apps desktop em Rust com Tauri (o Maestro e o Nightjar), com backend em axum, SQLite e voz e vídeo via WebRTC.',
     ],
     iaTitulo: 'Uso IA no desenvolvimento desde antes de ela virar padrão no mercado',
     ia: [
@@ -88,7 +89,7 @@ const pt = {
     imagemAnterior: 'Imagem anterior',
     proximaImagem: 'Próxima imagem',
   },
-  skills: { titulo: 'Skills', linha1: 'Com o que', linha2: 'eu trabalho.', diaADia: 'No dia a dia', jaUsei: 'Também já usei' },
+  skills: { titulo: 'Skills', linha1: 'Com o que', linha2: 'eu trabalho.', diaADia: 'No dia a dia', jaUsei: 'Já entreguei projetos com' },
   contato: {
     titulo: 'Contato',
     linha1: 'Vamos',
@@ -113,7 +114,7 @@ const pt = {
     tituloPagina: 'João Pedro Teixeira — Currículo',
     resumoTitulo: 'Resumo',
     resumo:
-      'Desenvolvedor full stack com 4+ anos construindo produtos web, com IA no centro de como eu desenvolvo. No Mercado Eletrônico (compras B2B), passei pelo dashboard do produto, pelo Design System da plataforma (incluindo o EletroDS Next em Vue 3) e hoje atuo full stack em Contas a Pagar, com Vue/Nuxt e C#/.NET. Fluxo agêntico estruturado (especificação → plano → agentes → testes → revisão humana) com Claude Code, MCPs e agentes customizados: a IA acelera, mas arquitetura, revisão e qualidade (TDD) são minhas.',
+      'Desenvolvedor full stack com 4+ anos construindo produtos web, com IA no centro de como eu desenvolvo. No Mercado Eletrônico (compras B2B), passei pelo dashboard do produto, pelo Design System da plataforma (incluindo o EletroDS Next em Vue 3) e hoje atuo full stack em Contas a Pagar, com Vue/Nuxt e C#/.NET. Fluxo agêntico estruturado (especificação → plano → agentes → testes → revisão humana) com Claude Code, MCPs e agentes customizados: a IA acelera, mas arquitetura, revisão e qualidade (TDD) são minhas. Escolho a stack pelo problema: já entreguei apps desktop em Rust com Tauri.',
     experiencia: 'Experiência',
     projetos: 'Projetos',
     habilidades: 'Habilidades',
@@ -145,9 +146,9 @@ const en: Dicionario = {
   },
   hero: {
     local: 'Lins, Brazil · remote',
-    frases: ['Full Stack Software Engineer', 'Agentic Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · REST APIs', 'Claude Code · AI Agents · MCP'],
+    frases: ['Full Stack Software Engineer', 'Agentic Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · REST APIs', 'Rust · Tauri · SQLite', 'Claude Code · AI Agents · MCP'],
     frasesSr:
-      'Full Stack Software Engineer · Agentic Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents and MCP',
+      'Full Stack Software Engineer · Agentic Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Rust, Tauri, Claude Code, AI Agents and MCP',
     pitch: 'I build web products from Design System to API — with AI at the core of my workflow and me in charge of quality.',
     verProjetos: 'See projects',
     baixarCv: 'Download resume',
@@ -162,6 +163,7 @@ const en: Dicionario = {
     paragrafos: [
       "I'm a full stack developer with 4+ years building web products — with AI at the core of how I build.",
       "At Mercado Eletrônico, a B2B procurement platform, I've worked on three fronts: the product's dashboard and main screens (Home team), the platform's Design System (EDS, including the new Vue 3 version) and, today, full stack development on the Accounts Payable and Invoice Automation team, where I adapted the tax journeys to Brazil's Tax Reform. I use Vue/Nuxt on the front end and C#/.NET on the back end.",
+      "I don't tie myself to one language: I pick the stack that best fits the problem, not the one I've used the longest. With AI in the workflow, picking up a new technology got fast, and that's how I shipped desktop apps in Rust with Tauri (Maestro and Nightjar), with an axum back end, SQLite and voice and video over WebRTC.",
     ],
     iaTitulo: 'I was using AI in development before it became the industry standard',
     ia: [
@@ -210,7 +212,7 @@ const en: Dicionario = {
     imagemAnterior: 'Previous image',
     proximaImagem: 'Next image',
   },
-  skills: { titulo: 'Skills', linha1: 'What I', linha2: 'work with.', diaADia: 'Day to day', jaUsei: 'Also used' },
+  skills: { titulo: 'Skills', linha1: 'What I', linha2: 'work with.', diaADia: 'Day to day', jaUsei: 'Shipped projects with' },
   contato: {
     titulo: 'Contact',
     linha1: "Let's",
@@ -235,7 +237,7 @@ const en: Dicionario = {
     tituloPagina: 'João Pedro Teixeira — Resume',
     resumoTitulo: 'Summary',
     resumo:
-      'Full stack developer with 4+ years building web products, with AI at the core of how I build. At Mercado Eletrônico (B2B procurement), I worked on the product dashboard and the platform Design System (including EletroDS Next in Vue 3), and now work full stack on Accounts Payable with Vue/Nuxt and C#/.NET. Structured agentic workflow (spec → plan → agents → tests → human review) with Claude Code, MCPs and custom agents: AI speeds things up, but architecture, review and quality (TDD) are on me.',
+      "Full stack developer with 4+ years building web products, with AI at the core of how I build. At Mercado Eletrônico (B2B procurement), I worked on the product dashboard and the platform Design System (including EletroDS Next in Vue 3), and now work full stack on Accounts Payable with Vue/Nuxt and C#/.NET. Structured agentic workflow (spec → plan → agents → tests → human review) with Claude Code, MCPs and custom agents: AI speeds things up, but architecture, review and quality (TDD) are on me. I pick the stack for the problem: I've shipped desktop apps in Rust with Tauri.",
     experiencia: 'Experience',
     projetos: 'Projects',
     habilidades: 'Skills',
