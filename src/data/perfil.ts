@@ -26,7 +26,7 @@ export const skills: Record<Lang, Grupo[]> = {
       jaUsei: ['Node.js'],
     },
     {
-      categoria: 'AI-Native Engineering',
+      categoria: 'Agentic Engineering',
       diaADia: ['Claude Code', 'Cursor', 'Agentes de código', 'MCP (Jira, Playwright)', 'Skills e agentes customizados', 'Agentes em merge requests', 'Refatoração e testes com IA', 'Revisão humana'],
       jaUsei: [],
     },
@@ -53,7 +53,7 @@ export const skills: Record<Lang, Grupo[]> = {
       jaUsei: ['Node.js'],
     },
     {
-      categoria: 'AI-Native Engineering',
+      categoria: 'Agentic Engineering',
       diaADia: ['Claude Code', 'Cursor', 'Coding agents', 'MCP (Jira, Playwright)', 'Custom skills and agents', 'Merge request agents', 'AI-driven refactoring and testing', 'Human review'],
       jaUsei: [],
     },
