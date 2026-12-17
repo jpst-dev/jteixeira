@@ -9,7 +9,8 @@ export const contato = {
   local: { pt: 'Lins, SP · remoto', en: 'Lins, Brazil · remote' } satisfies Record<Lang, string>,
 };
 
-// diaADia: o que uso no trabalho hoje; jaUsei: o que já usei em projetos.
+// diaADia: o que uso no trabalho hoje; jaUsei: tecnologias com que já entreguei projetos
+// (ver src/content/projetos). Um grupo pode ter só jaUsei.
 type Grupo = { categoria: string; diaADia: string[]; jaUsei: string[] };
 
 export const skills: Record<Lang, Grupo[]> = {
@@ -34,6 +35,11 @@ export const skills: Record<Lang, Grupo[]> = {
       diaADia: ['TDD', 'Jest', 'Cypress', 'Playwright', 'Code review', 'CI/CD', 'Docker', 'Acessibilidade', 'Performance web'],
       jaUsei: ['Vitest'],
     },
+    {
+      categoria: 'Desktop & sistemas',
+      diaADia: [],
+      jaUsei: ['Rust', 'Tauri 2', 'axum', 'SQLite', 'WebRTC (LiveKit)', 'WPF', 'PowerShell'],
+    },
   ],
   en: [
     {
@@ -55,6 +61,11 @@ export const skills: Record<Lang, Grupo[]> = {
       categoria: 'Quality, testing & delivery',
       diaADia: ['TDD', 'Jest', 'Cypress', 'Playwright', 'Code review', 'CI/CD', 'Docker', 'Accessibility', 'Web performance'],
       jaUsei: ['Vitest'],
+    },
+    {
+      categoria: 'Desktop & systems',
+      diaADia: [],
+      jaUsei: ['Rust', 'Tauri 2', 'axum', 'SQLite', 'WebRTC (LiveKit)', 'WPF', 'PowerShell'],
     },
   ],
 };

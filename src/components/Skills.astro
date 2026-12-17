@@ -8,8 +8,8 @@ import { t } from '../i18n/ui';
 const lang = langDe(Astro.url.pathname);
 const tx = t(lang).skills;
 const grupos = skills[lang];
-// Ícone de cada grupo, na ordem de perfil.skills: front, back, IA, qualidade.
-const icones = ['monitor', 'server', 'sparkles', 'shield-check'] as const;
+// Ícone de cada grupo, na ordem de perfil.skills: front, back, IA, qualidade, desktop.
+const icones = ['monitor', 'server', 'sparkles', 'shield-check', 'cpu'] as const;
 ---
 
 <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-24 sm:py-32">
@@ -23,19 +23,24 @@ const icones = ['monitor', 'server', 'sparkles', 'shield-check'] as const;
           'card rounded-2xl p-6 transition-colors hover:border-border-strong',
           i === 0 && 'md:col-span-2',
           i === 3 && 'md:col-span-2',
+          i === 4 && 'md:col-span-3',
         ]}
       >
         <h3 class="font-semibold mb-4 flex items-center gap-3">
           <span class="icone-contorno" aria-hidden="true"><Icon name={icones[i]} size={16} /></span>
           {grupo.categoria}
         </h3>
-        <p class="mb-2 font-mono text-xs text-subtle">{tx.diaADia}</p>
-        <ul class="flex flex-wrap gap-2 font-mono text-xs">
-          {grupo.diaADia.map((item) => <li class="tag tag-principal">{item}</li>)}
-        </ul>
+        {grupo.diaADia.length > 0 && (
+          <>
+            <p class="mb-2 font-mono text-xs text-subtle">{tx.diaADia}</p>
+            <ul class="flex flex-wrap gap-2 font-mono text-xs">
+              {grupo.diaADia.map((item) => <li class="tag tag-principal">{item}</li>)}
+            </ul>
+          </>
+        )}
         {grupo.jaUsei.length > 0 && (
           <>
-            <p class="mt-5 mb-2 font-mono text-xs text-subtle">{tx.jaUsei}</p>
+            <p class:list={['mb-2 font-mono text-xs text-subtle', grupo.diaADia.length > 0 && 'mt-5']}>{tx.jaUsei}</p>
             <ul class="flex flex-wrap gap-2 font-mono text-xs">
               {grupo.jaUsei.map((item) => <li class="tag">{item}</li>)}
             </ul>

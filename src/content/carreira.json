@@ -10,7 +10,7 @@
     "bullets": [
       "Adequei 12 jornadas de compra (pré-pedido, pedido e nota fiscal) à Reforma Tributária 2027, com um novo motor de cálculo de IBS/CBS/IS parametrizável por vigência, entregue em ~2,5 meses, antes da vigência legal.",
       "Fechei uma brecha de acesso indevido a documentos em 6 transações, centralizando a autorização numa camada comum com liberação por feature flag e rollback sem deploy.",
-      "Instrumentei 3 front-ends com Grafana Faro (RUM), capturando erros de client-side e Web Vitals e ligando cada clique ao trace do back-end.",
+      "Instrumentei 3 front-ends com Grafana Faro (RUM): erros de client-side e Web Vitals ligados ao trace do back-end.",
       "Full stack (Vue.js/Nuxt e C#/.NET) com IA no fluxo: Claude Code com skills de code review, MCPs (Jira, Playwright) e agentes em merge requests, com revisão humana e testes."
     ],
     "tags": [
@@ -30,7 +30,7 @@
       "bullets": [
         "Adapted 12 purchasing journeys (pre-orders, orders and invoices) to Brazil’s 2027 Tax Reform, with a new IBS/CBS/IS tax engine configurable by effective date, delivered in ~2.5 months, ahead of the legal deadline.",
         "Closed a document access gap in 6 transactions by centralizing authorization in a shared layer, behind a feature flag with no-deploy rollback.",
-        "Instrumented 3 front ends with Grafana Faro (RUM), capturing client errors and Web Vitals and linking each click to its back-end trace.",
+        "Instrumented 3 front ends with Grafana Faro (RUM), linking client errors and Web Vitals to back-end traces.",
         "Full stack (Vue.js/Nuxt and C#/.NET) with AI in the workflow: Claude Code with code review skills, MCPs (Jira, Playwright) and merge request agents, with human review and tests."
       ],
       "tags": [
@@ -90,7 +90,7 @@
     "descricao": "Time responsável pelas telas de entrada da plataforma de compras B2B: dashboard e acompanhamento de requisições, pedidos, contratos, notas fiscais e fornecedores.",
     "bullets": [
       "Construí do zero a Home Dashboard personalizável (web e mobile, 6 idiomas): 3 painéis padrão com widgets arrastáveis e redimensionáveis, filtros e layout salvo por usuário.",
-      "Criei no design system a biblioteca com ~9 tipos de widget e redesenhei a navegação (sidebar para abas) com base em pesquisa com usuários.",
+      "Criei a biblioteca de ~9 tipos de widget e redesenhei a navegação (sidebar para abas) com base em pesquisa com usuários.",
       "Evoluí os grids com filtros salvos, múltiplos e sugeridos, colunas personalizadas e exportação, com i18n e testes em Cypress."
     ],
     "tags": [
@@ -105,7 +105,7 @@
       "descricao": "Team responsible for the entry screens of the B2B procurement platform: the dashboard and tracking of requisitions, orders, contracts, invoices and suppliers.",
       "bullets": [
         "Built the customizable Home Dashboard from scratch (web and mobile, 6 languages): 3 default panels with draggable and resizable widgets, filters and per-user saved layouts.",
-        "Built a design system library with ~9 widget types and redesigned the navigation (sidebar to tabs) from user research.",
+        "Built a ~9 widget type library and redesigned the navigation (sidebar to tabs) based on user research.",
         "Evolved data grids with saved, multi-value and suggested filters, custom columns and export, with i18n and Cypress tests."
       ]
     }
