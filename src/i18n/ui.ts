@@ -4,9 +4,9 @@ import type { Lang } from './rotas';
 
 const pt = {
   meta: {
-    titulo: 'João Pedro Teixeira — Full Stack Developer · AI-Native Engineering',
+    titulo: 'João Pedro Teixeira — Full Stack Software Engineer · Agentic Engineering',
     descricao:
-      'Desenvolvedor full stack · AI-Native Engineering. 4+ anos construindo produtos web do Design System à API: Vue/Nuxt, React, TypeScript e C#/.NET, com Claude Code, agentes de IA e MCP no centro do fluxo e foco em testes e qualidade.',
+      'Full Stack Software Engineer · Agentic Engineering. Desenvolvedor full stack com 4+ anos construindo produtos web do Design System à API: Vue/Nuxt, React, TypeScript e C#/.NET, com Claude Code, agentes de IA e MCP no centro do fluxo e foco em testes e qualidade.',
     locale: 'pt_BR',
     htmlLang: 'pt-BR',
   },
@@ -23,9 +23,9 @@ const pt = {
   },
   hero: {
     local: 'Lins, SP · remoto',
-    frases: ['Full Stack Developer', 'AI-Native Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · APIs REST', 'Claude Code · AI Agents · MCP'],
+    frases: ['Full Stack Software Engineer', 'Agentic Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · APIs REST', 'Claude Code · AI Agents · MCP'],
     frasesSr:
-      'Full Stack Developer · AI-Native Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents e MCP',
+      'Full Stack Software Engineer · Agentic Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents e MCP',
     pitch: 'Construo produtos web do Design System à API — com IA no centro do fluxo e eu no controle da qualidade.',
     verProjetos: 'Ver projetos',
     baixarCv: 'Baixar CV',
@@ -94,7 +94,7 @@ const pt = {
     linha1: 'Vamos',
     linha2: 'conversar?',
     texto:
-      'Aberto a oportunidades como Full Stack / AI-Native Developer — e a trocar ideia sobre Vue, .NET, Design Systems e IA no desenvolvimento.',
+      'Aberto a oportunidades como Full Stack Software Engineer / Desenvolvedor Full Stack — e a trocar ideia sobre Vue, .NET, Design Systems e IA no desenvolvimento.',
     copiar: 'Copiar',
     copiado: 'Copiado!',
     copiadoStatus: 'E-mail copiado para a área de transferência',
@@ -127,9 +127,9 @@ export type Dicionario = typeof pt;
 
 const en: Dicionario = {
   meta: {
-    titulo: 'João Pedro Teixeira — Full Stack Developer · AI-Native Engineering',
+    titulo: 'João Pedro Teixeira — Full Stack Software Engineer · Agentic Engineering',
     descricao:
-      'Full stack developer · AI-Native Engineering. 4+ years building web products from Design System to API: Vue/Nuxt, React, TypeScript and C#/.NET, with Claude Code, AI agents and MCP at the core of the workflow and a focus on testing and quality.',
+      'Full Stack Software Engineer · Agentic Engineering. 4+ years building web products from Design System to API: Vue/Nuxt, React, TypeScript and C#/.NET, with Claude Code, AI agents and MCP at the core of the workflow and a focus on testing and quality.',
     locale: 'en_US',
     htmlLang: 'en',
   },
@@ -145,9 +145,9 @@ const en: Dicionario = {
   },
   hero: {
     local: 'Lins, Brazil · remote',
-    frases: ['Full Stack Developer', 'AI-Native Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · REST APIs', 'Claude Code · AI Agents · MCP'],
+    frases: ['Full Stack Software Engineer', 'Agentic Engineering', 'Vue/Nuxt · React · TypeScript', 'C#/.NET · REST APIs', 'Claude Code · AI Agents · MCP'],
     frasesSr:
-      'Full Stack Developer · AI-Native Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents and MCP',
+      'Full Stack Software Engineer · Agentic Engineering — Vue/Nuxt, React, TypeScript, C#/.NET, Claude Code, AI Agents and MCP',
     pitch: 'I build web products from Design System to API — with AI at the core of my workflow and me in charge of quality.',
     verProjetos: 'See projects',
     baixarCv: 'Download resume',
@@ -216,7 +216,7 @@ const en: Dicionario = {
     linha1: "Let's",
     linha2: 'talk?',
     texto:
-      "Open to opportunities as a Full Stack / AI-Native Developer — and always happy to talk Vue, .NET, Design Systems and AI in software development.",
+      "Open to opportunities as a Full Stack Software Engineer — and always happy to talk Vue, .NET, Design Systems and AI in software development.",
     copiar: 'Copy',
     copiado: 'Copied!',
     copiadoStatus: 'Email copied to clipboard',
